@@ -16,6 +16,7 @@ export default class ActorConfiguration extends ActorConfigurationBase {
     id: "vino-actor-configuration",
     tag: "form",
     position: { width: 1000, height: 700 },
+    window: { title: "VINO.ACTORCONFIG.CoreSettings", resizable: true },
     form: {
       closeOnSubmit: true,
       handler: async function (event, form, formData) {
