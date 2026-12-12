@@ -56,6 +56,12 @@ const { default: ActorConfiguration } = await import("../apps/ActorConfiguration
 const { default: SettingsForm } = await import("../scripts/SettingsForm.mjs?v13");
 const { default: Settings } = await import("../scripts/Settings.mjs");
 
+test("V13 configuration windows can be resized and the actor window has a title", () => {
+  assert.equal(ActorConfiguration.DEFAULT_OPTIONS.window.resizable, true);
+  assert.equal(ActorConfiguration.DEFAULT_OPTIONS.window.title, "VINO.ACTORCONFIG.CoreSettings");
+  assert.equal(SettingsForm.DEFAULT_OPTIONS.window.resizable, true);
+});
+
 test("V13 actor form saves submitted fields and closes only once", async () => {
   const updates = [];
   const actor = { update: async (data) => updates.push(data) };

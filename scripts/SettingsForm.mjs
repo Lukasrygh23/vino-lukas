@@ -12,7 +12,7 @@ export default class SettingsForm extends SettingsFormBase {
     id: "defaultmoods-settings-form",
     tag: "form",
     classes: ["sheet", "vinoDefaultMooodSettings"],
-    window: { title: "ViNo Default Moods" },
+    window: { title: "ViNo Default Moods", resizable: true },
     position: { width: 500 },
     form: {
       closeOnSubmit: true,
